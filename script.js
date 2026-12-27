@@ -76,12 +76,12 @@ if (window.CursAnimation) {
     selector: ".reveal",
     threshold: 0.14,
     duration: isMobile ? 300 : 440,
-    agents: isMobile ? 1 : 2,
+    agents: isMobile ? 2 : 5,
     color: "auto",
     autoDark: "#111111",
     autoLight: "#f3f0e8",
     colors: ["#f3f0e8", "#ffd84d", "#5cc8ff", "#8b7cff", "#ff9ec4"],
-    label: false,
+    label: !isMobile,
     stagger: isMobile ? 0 : 60,
     maxConcurrent: isMobile ? 1 : 2,
     typeText: true,
@@ -89,6 +89,12 @@ if (window.CursAnimation) {
     charDelay: isMobile ? 4 : 9,
     maxTypeDuration: isMobile ? 420 : 980,
     pen: true,
+    guides: !isMobile,
+    handles: !isMobile,
+    names: !isMobile,
+    speed: 1,
+    gather: !isMobile,
+    gatherDuration: 1100,
     revealClass: "visible"
   });
 }
