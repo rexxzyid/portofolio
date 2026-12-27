@@ -842,7 +842,7 @@ footer p {
 
 .reveal {
   opacity: 0;
-  transition: opacity .45s ease;
+  transition: none;
 }
 
 .reveal.visible {
