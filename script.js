@@ -93,7 +93,7 @@ if (window.CursAnimation) {
     handles: !isMobile,
     names: !isMobile,
     speed: 1,
-    gather: !isMobile,
+    gather: true,
     gatherDuration: 1100,
     revealClass: "visible"
   });
